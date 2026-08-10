@@ -40,7 +40,7 @@
                 <artifactId>maven-checkstyle-plugin</artifactId>
                 <version>3.5.0</version>
                 <configuration>
-                    <configLocation>sun_checks.xml</configLocation>
+   <configLocation>checkstyle.xml</configLocation>
                 </configuration>
             </plugin>
 
