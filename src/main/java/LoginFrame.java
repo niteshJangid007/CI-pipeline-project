@@ -11,6 +11,15 @@ import java.awt.GridBagConstraints;
 import java.awt.GridBagLayout;
 import java.awt.Insets;
 
+class UserService {
+    public User authenticate(String username, String password) {
+        return null;
+    }
+}
+
+class User {
+}
+
 public class LoginFrame extends JFrame {
     private final JTextField usernameField;
     private final JPasswordField passwordField;
@@ -84,7 +93,8 @@ public class LoginFrame extends JFrame {
         User user = userService.authenticate(username, password);
         if (user != null) {
             showMessage("Login successful!", new Color(0, 128, 0));
-            new DashboardFrame(user).setVisible(true);
+            // TODO: Uncomment when DashboardFrame is implemented
+            // new DashboardFrame(user).setVisible(true);
             dispose();
         } else {
             showMessage("Invalid username or password.", Color.RED);
